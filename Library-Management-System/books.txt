@@ -1,0 +1,22 @@
+{
+    "101": {
+        "Title": "python",
+        "Author": "jyson",
+        "Status": "Available"
+    },
+    "102": {
+        "Title": "java",
+        "Author": "ram",
+        "Status": "Available"
+    },
+    "103": {
+        "Title": "maths",
+        "Author": "suraya",
+        "Status": "Issued"
+    },
+    "104": {
+        "Title": "sceince",
+        "Author": "ram",
+        "Status": "Available"
+    }
+}
